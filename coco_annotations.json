@@ -323,6 +323,18 @@
       "file_name": "51.png",
       "width": 2560,
       "height": 1440
+    },
+    {
+      "id": 57,
+      "file_name": "54.png",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 58,
+      "file_name": "55.png",
+      "width": 1920,
+      "height": 1080
     }
   ],
   "annotations": [
@@ -1625,6 +1637,58 @@
       ],
       "area": 2346,
       "iscrowd": 0
+    },
+    {
+      "id": 101,
+      "image_id": 58,
+      "category_id": 99,
+      "bbox": [
+        899,
+        334,
+        125,
+        42
+      ],
+      "area": 5250,
+      "iscrowd": 0
+    },
+    {
+      "id": 102,
+      "image_id": 58,
+      "category_id": 102,
+      "bbox": [
+        871,
+        697,
+        181,
+        51
+      ],
+      "area": 9231,
+      "iscrowd": 0
+    },
+    {
+      "id": 103,
+      "image_id": 58,
+      "category_id": 103,
+      "bbox": [
+        722,
+        461,
+        51,
+        29
+      ],
+      "area": 1479,
+      "iscrowd": 0
+    },
+    {
+      "id": 104,
+      "image_id": 57,
+      "category_id": 104,
+      "bbox": [
+        1463,
+        763,
+        112,
+        42
+      ],
+      "area": 4704,
+      "iscrowd": 0
     }
   ],
   "categories": [
@@ -2119,6 +2183,11 @@
       "supercategory": ""
     },
     {
+      "id": 99,
+      "name": "browser_node",
+      "supercategory": ""
+    },
+    {
       "id": 100,
       "name": "event_999nights_item_heterogeneous_unit",
       "supercategory": ""
@@ -2126,6 +2195,21 @@
     {
       "id": 101,
       "name": "buy_max",
+      "supercategory": ""
+    },
+    {
+      "id": 102,
+      "name": "browser_node_confirm",
+      "supercategory": ""
+    },
+    {
+      "id": 103,
+      "name": "browser_node_rec",
+      "supercategory": ""
+    },
+    {
+      "id": 104,
+      "name": "browser_start_game",
       "supercategory": ""
     }
   ]
