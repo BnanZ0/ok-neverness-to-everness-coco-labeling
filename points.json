@@ -23,6 +23,12 @@
       "file_name": "46.png",
       "width": 2560,
       "height": 1440
+    },
+    {
+      "id": 5,
+      "file_name": "56.png",
+      "width": 2560,
+      "height": 1440
     }
   ],
   "annotations": [
@@ -184,11 +190,11 @@
     },
     {
       "id": 13,
-      "image_id": 1,
+      "image_id": 5,
       "category_id": 13,
       "bbox": [
-        146,
-        497,
+        2196,
+        395,
         0,
         0
       ],
@@ -197,11 +203,11 @@
     },
     {
       "id": 14,
-      "image_id": 3,
+      "image_id": 1,
       "category_id": 14,
       "bbox": [
-        859,
-        972,
+        146,
+        497,
         0,
         0
       ],
@@ -213,8 +219,8 @@
       "image_id": 3,
       "category_id": 15,
       "bbox": [
-        1355,
-        678,
+        859,
+        972,
         0,
         0
       ],
@@ -225,6 +231,19 @@
       "id": 16,
       "image_id": 3,
       "category_id": 16,
+      "bbox": [
+        1355,
+        678,
+        0,
+        0
+      ],
+      "area": 0,
+      "iscrowd": 0
+    },
+    {
+      "id": 17,
+      "image_id": 3,
+      "category_id": 17,
       "bbox": [
         699,
         566,
@@ -298,21 +317,26 @@
     },
     {
       "id": 13,
-      "name": "panels.f2.mission",
+      "name": "panels.f1.hunter.goto",
       "supercategory": "panels"
     },
     {
       "id": 14,
-      "name": "panels.f5.coffee",
+      "name": "panels.f2.mission",
       "supercategory": "panels"
     },
     {
       "id": 15,
-      "name": "panels.f5.hobbies",
+      "name": "panels.f5.coffee",
       "supercategory": "panels"
     },
     {
       "id": 16,
+      "name": "panels.f5.hobbies",
+      "supercategory": "panels"
+    },
+    {
+      "id": 17,
       "name": "panels.f5.house",
       "supercategory": "panels"
     }

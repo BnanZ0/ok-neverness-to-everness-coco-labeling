@@ -17,6 +17,12 @@
       "file_name": "46.png",
       "width": 2560,
       "height": 1440
+    },
+    {
+      "id": 4,
+      "file_name": "56.png",
+      "width": 2560,
+      "height": 1440
     }
   ],
   "annotations": [
@@ -97,6 +103,32 @@
       ],
       "area": 134000,
       "iscrowd": 0
+    },
+    {
+      "id": 7,
+      "image_id": 4,
+      "category_id": 7,
+      "bbox": [
+        318,
+        763,
+        247,
+        391
+      ],
+      "area": 96577,
+      "iscrowd": 0
+    },
+    {
+      "id": 8,
+      "image_id": 4,
+      "category_id": 8,
+      "bbox": [
+        1162,
+        322,
+        159,
+        941
+      ],
+      "area": 149619,
+      "iscrowd": 0
     }
   ],
   "categories": [
@@ -128,6 +160,16 @@
     {
       "id": 6,
       "name": "panels.f1.entry_area",
+      "supercategory": ""
+    },
+    {
+      "id": 7,
+      "name": "panels.f1.hunter.scroll_area",
+      "supercategory": ""
+    },
+    {
+      "id": 8,
+      "name": "panels.f1.hunter.search_area",
       "supercategory": ""
     }
   ]
