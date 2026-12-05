@@ -341,6 +341,12 @@
       "file_name": "56.png",
       "width": 2560,
       "height": 1440
+    },
+    {
+      "id": 60,
+      "file_name": "57.png",
+      "width": 2560,
+      "height": 1440
     }
   ],
   "annotations": [
@@ -1708,6 +1714,32 @@
       ],
       "area": 2809,
       "iscrowd": 0
+    },
+    {
+      "id": 106,
+      "image_id": 60,
+      "category_id": 106,
+      "bbox": [
+        1778,
+        864,
+        27,
+        31
+      ],
+      "area": 837,
+      "iscrowd": 0
+    },
+    {
+      "id": 107,
+      "image_id": 60,
+      "category_id": 107,
+      "bbox": [
+        1778,
+        963,
+        27,
+        31
+      ],
+      "area": 837,
+      "iscrowd": 0
     }
   ],
   "categories": [
@@ -2234,6 +2266,16 @@
     {
       "id": 105,
       "name": "f1_activity_claimed",
+      "supercategory": ""
+    },
+    {
+      "id": 106,
+      "name": "fountain_sign",
+      "supercategory": ""
+    },
+    {
+      "id": 107,
+      "name": "fountain_coin",
       "supercategory": ""
     }
   ]
