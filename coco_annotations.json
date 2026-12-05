@@ -1695,6 +1695,19 @@
       ],
       "area": 4704,
       "iscrowd": 0
+    },
+    {
+      "id": 105,
+      "image_id": 9,
+      "category_id": 105,
+      "bbox": [
+        885,
+        297,
+        53,
+        53
+      ],
+      "area": 2809,
+      "iscrowd": 0
     }
   ],
   "categories": [
@@ -2216,6 +2229,11 @@
     {
       "id": 104,
       "name": "browser_start_game",
+      "supercategory": ""
+    },
+    {
+      "id": 105,
+      "name": "f1_activity_claimed",
       "supercategory": ""
     }
   ]
