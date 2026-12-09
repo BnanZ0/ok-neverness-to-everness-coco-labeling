@@ -347,6 +347,12 @@
       "file_name": "57.png",
       "width": 2560,
       "height": 1440
+    },
+    {
+      "id": 61,
+      "file_name": "58.png",
+      "width": 2560,
+      "height": 1440
     }
   ],
   "annotations": [
@@ -1740,6 +1746,58 @@
       ],
       "area": 837,
       "iscrowd": 0
+    },
+    {
+      "id": 108,
+      "image_id": 61,
+      "category_id": 108,
+      "bbox": [
+        174,
+        1197,
+        78,
+        81
+      ],
+      "area": 6318,
+      "iscrowd": 0
+    },
+    {
+      "id": 109,
+      "image_id": 61,
+      "category_id": 109,
+      "bbox": [
+        402,
+        1207,
+        73,
+        73
+      ],
+      "area": 5329,
+      "iscrowd": 0
+    },
+    {
+      "id": 110,
+      "image_id": 61,
+      "category_id": 110,
+      "bbox": [
+        641,
+        1207,
+        66,
+        74
+      ],
+      "area": 4884,
+      "iscrowd": 0
+    },
+    {
+      "id": 111,
+      "image_id": 61,
+      "category_id": 111,
+      "bbox": [
+        2307,
+        1194,
+        92,
+        89
+      ],
+      "area": 8188,
+      "iscrowd": 0
     }
   ],
   "categories": [
@@ -2276,6 +2334,26 @@
     {
       "id": 107,
       "name": "fountain_coin",
+      "supercategory": ""
+    },
+    {
+      "id": 108,
+      "name": "fish_frenzy_q",
+      "supercategory": ""
+    },
+    {
+      "id": 109,
+      "name": "fish_frenzy_w",
+      "supercategory": ""
+    },
+    {
+      "id": 110,
+      "name": "fish_frenzy_e",
+      "supercategory": ""
+    },
+    {
+      "id": 111,
+      "name": "fish_frenzy_bucket",
       "supercategory": ""
     }
   ]
