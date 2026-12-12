@@ -353,6 +353,30 @@
       "file_name": "58.png",
       "width": 2560,
       "height": 1440
+    },
+    {
+      "id": 62,
+      "file_name": "59.png",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 63,
+      "file_name": "60.png",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 64,
+      "file_name": "61.png",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 65,
+      "file_name": "62.png",
+      "width": 1920,
+      "height": 1080
     }
   ],
   "annotations": [
@@ -1798,6 +1822,58 @@
       ],
       "area": 8188,
       "iscrowd": 0
+    },
+    {
+      "id": 112,
+      "image_id": 62,
+      "category_id": 112,
+      "bbox": [
+        1390,
+        135,
+        255,
+        62
+      ],
+      "area": 15810,
+      "iscrowd": 0
+    },
+    {
+      "id": 113,
+      "image_id": 63,
+      "category_id": 113,
+      "bbox": [
+        324,
+        745,
+        38,
+        44
+      ],
+      "area": 1672,
+      "iscrowd": 0
+    },
+    {
+      "id": 114,
+      "image_id": 64,
+      "category_id": 114,
+      "bbox": [
+        752,
+        912,
+        44,
+        44
+      ],
+      "area": 1936,
+      "iscrowd": 0
+    },
+    {
+      "id": 115,
+      "image_id": 65,
+      "category_id": 115,
+      "bbox": [
+        1710,
+        119,
+        76,
+        69
+      ],
+      "area": 5244,
+      "iscrowd": 0
     }
   ],
   "categories": [
@@ -2354,6 +2430,26 @@
     {
       "id": 111,
       "name": "fish_frenzy_bucket",
+      "supercategory": ""
+    },
+    {
+      "id": 112,
+      "name": "trackless_guide_tab",
+      "supercategory": ""
+    },
+    {
+      "id": 113,
+      "name": "trackless_station_door",
+      "supercategory": ""
+    },
+    {
+      "id": 114,
+      "name": "trackless_nav_marker",
+      "supercategory": ""
+    },
+    {
+      "id": 115,
+      "name": "trackless_reward_entry",
       "supercategory": ""
     }
   ]
