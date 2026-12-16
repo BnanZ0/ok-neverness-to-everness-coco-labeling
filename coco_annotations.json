@@ -377,6 +377,12 @@
       "file_name": "62.png",
       "width": 1920,
       "height": 1080
+    },
+    {
+      "id": 66,
+      "file_name": "65.png",
+      "width": 1920,
+      "height": 1080
     }
   ],
   "annotations": [
@@ -1874,6 +1880,19 @@
       ],
       "area": 5244,
       "iscrowd": 0
+    },
+    {
+      "id": 116,
+      "image_id": 66,
+      "category_id": 116,
+      "bbox": [
+        224,
+        626,
+        39,
+        44
+      ],
+      "area": 1716,
+      "iscrowd": 0
     }
   ],
   "categories": [
@@ -2450,6 +2469,11 @@
     {
       "id": 115,
       "name": "trackless_reward_entry",
+      "supercategory": ""
+    },
+    {
+      "id": 116,
+      "name": "trackless_enemy_indicator",
       "supercategory": ""
     }
   ]
